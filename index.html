@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sara's Story</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== DEV ONLY: remove this whole block before shipping ===== -->
+  <button id="devSkipBtn" class="dev-skip-btn">&#9193; DEV: Skip Intro</button>
+  <button id="devWalkBtn" class="dev-skip-btn" style="left: 170px;">&#128694; DEV: Walk Demo</button>
+  <button id="devSpriteBtn" class="dev-skip-btn" style="left: 330px;">&#127916; DEV: Sprite Demo</button>
+  <button id="devVideoBtn" class="dev-skip-btn" style="left: 500px;">&#127916; DEV: Video Intro</button>
+  <button id="devGifBtn" class="dev-skip-btn" style="left: 670px;">&#128250; DEV: Title Card</button>
+  <button id="devEntryBtn" class="dev-skip-btn" style="top: 50px; left: 10px;">&#127916; DEV: Entry Video</button>
+  <!-- ===== end dev-only block ===== -->
+
+  <div id="consent-screen" class="screen active">
+    <div class="consent-card">
+      <h1 class="consent-title">Confidentiality Agreement</h1>
+      <p class="consent-text">
+  I hereby solemnly declare that I shall keep everything strictly confidential and secret just like Shubham keeps pretending he knows everything during stand-up calls,
+  and the way we all know NeoInt won't go into production before December even if the entire Anthropic team joins us, a girl keeps her age, a man keeps his salary, a LGBTQ person keeps their identity in India ..
+
+        <br><br>
+        My lips are sealed like a developer's brain. My memory is sharp
+        but my confidentiality is sharper!
+      </p>
+      <div class="consent-actions">
+        <button id="rejectBtn" class="btn btn-reject">Reject</button>
+        <button id="hindiBtn" class="btn btn-accept">Read in Hindi</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="hindi-screen" class="screen">
+    <div class="consent-card hindi-card">
+      <div class="image-frame">
+        <img src="assets/Convent School English Rules.png" alt="No Hindi! Only English!" class="hindi-image">
+      </div>
+      <div class="consent-actions">
+        <button id="finalAcceptBtn" class="btn btn-accept">Hallelujah Accept</button>
+      </div>
+      <p id="audioStatus" class="audio-status"></p>
+    </div>
+  </div>
+
+  <div id="disclaimer-screen" class="screen">
+    <img class="disclaimer-charbg" src="assets/MainChar.png" alt="">
+    <div class="disclaimer-bg"></div>
+    <div class="disclaimer-bg disclaimer-bg-2"></div>
+    <div class="disclaimer-particles"></div>
+    <div class="disclaimer-fire"></div>
+    <div class="disclaimer-scanline"></div>
+    <div class="disclaimer-overlay"></div>
+
+    <div class="hud-corner corner-tl"></div>
+    <div class="hud-corner corner-tr"></div>
+    <div class="hud-corner corner-bl"></div>
+    <div class="hud-corner corner-br"></div>
+    <div class="hud-tag hud-tag-tl">[ MISSION BRIEFING ]</div>
+    <div class="hud-tag hud-tag-tr"><span class="rec-dot"></span> REC</div>
+
+    <div class="disclaimer-content">
+      <div class="hud-panel">
+        <h1 class="disclaimer-title">DISCLAIMER</h1>
+        <div class="disclaimer-text">
+          <p>This game has been created purely for entertainment purposes, to bring back the lost original smile on the player's face.</p>
+          <p>All characters and events depicted in this game are based on true incidents, and the names of the characters have been changed. If, under any circumstances, the name of any character or location matches a real one, it shall be considered purely coincidental. And yes, certain things have been added intentionally because the developer has an uncontrollable urge to create mischief.</p>
+          <p>No animals were harmed during the development of this game. In fact, the developer himself has become mentally disturbed.</p>
+          <p>The developer has made every possible effort to ensure that this game does not hurt the sentiments of any caste, religion, or community, because the developer himself belongs to the community of crazy people.</p>
+          <p>The developer's intentions are extremely pure and clean, just like Ibrahim Ali Khan, because he cannot remove the time.</p>
+          <p>If any scene in this game makes you uncomfortable, offended, or emotionally hurt, kindly provide feedback or report it to the developer before taking any action from your side. Because the developer is already scared shitless about your response.</p>
+          <p>This game is private and highly secure. According to the developer, no one else can get their hands on the original source code, and nobody except you can access this game.</p>
+          <p><strong>Thank you!</strong></p>
+          <p><strong>Issued in the public interest, but absolutely essential for the developer's survival.</strong></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="banner-screen" class="screen">
+    <img src="assets/banner.png" alt="Pixels Shooter" class="banner-image">
+
+    <div class="banner-corner-fx"></div>
+    <div class="banner-particles banner-particles-tl"></div>
+    <div class="banner-particles banner-particles-tr"></div>
+    <div class="banner-particles banner-particles-bl"></div>
+
+    <div class="hud-corner corner-tl"></div>
+    <div class="hud-corner corner-tr"></div>
+    <div class="hud-corner corner-bl"></div>
+    <div class="hud-corner corner-br"></div>
+    <div class="hud-tag hud-tag-tl">[ SHOOTING CHAMPIONSHIP ]</div>
+
+    <button id="bannerContinueBtn" class="continue-btn">Click to Continue</button>
+  </div>
+
+  <div id="production-screen" class="screen">
+    <div class="production-fade">
+      <div class="production-particles"></div>
+      <div class="production-text">A Brain In Duck Production</div>
+    </div>
+  </div>
+
+  <div id="video-screen" class="screen">
+    <video id="introVideo" class="intro-video" src="video/shooting-championship-opening.mp4" playsinline></video>
+    <div class="hud-corner corner-tl"></div>
+    <div class="hud-corner corner-tr"></div>
+    <div class="hud-corner corner-bl"></div>
+    <div class="hud-corner corner-br"></div>
+  </div>
+
+  <div id="gifhero-screen" class="screen">
+    <div class="gifhero-fade">
+      <div id="gifHeroTitle" class="gifhero-title">Few Days Back...</div>
+    </div>
+  </div>
+
+  <div id="game-root" class="screen"></div>
+
+  <audio id="acceptAudio" src="audios/chaliye-shuru-karte-hai-audio-meme-download.mp3" preload="auto"></audio>
+  <audio id="hindiAudio" src="audios/hinditheme.mp3" preload="auto"></audio>
+  <audio id="disclaimerAudio" src="audios/desclimer.mp3" preload="auto"></audio>
+  <audio id="bannerAudio" src="audios/banner%20theme.mp3" preload="auto" loop></audio>
+  <audio id="announcementAudio" src="assets/aanoucememnt.mp3" preload="auto"></audio>
+
+  <script src="js/scene.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
